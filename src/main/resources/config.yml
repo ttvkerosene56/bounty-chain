@@ -1,0 +1,7 @@
+border-start: 2000
+border-end: 100
+grace-seconds: 300
+shrink-after-seconds: 1200
+shrink-duration-seconds: 1800
+compass-update-seconds: 30
+heartbeat-range: 80

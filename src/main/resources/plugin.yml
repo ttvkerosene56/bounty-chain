@@ -1,0 +1,11 @@
+name: BountyChain
+version: '1.0'
+main: events.letwyn.bounty.BountyChain
+api-version: '1.21'
+commands:
+  bounty:
+    usage: /bounty <start|stop>
+    permission: bounty.admin
+permissions:
+  bounty.admin:
+    default: op
